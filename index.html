@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tarjeta de Presentación</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="theme-toggle" aria-label="Controles de tema">
+    <span class="mode-label" id="mode-label">Modo oscuro</span>
+    <div class="pill" id="theme-toggle" role="button" tabindex="0">
+      <div class="thumb-toggle"></div>
+    </div>
+    <button class="reset-pref" id="reset-pref" type="button">Reset</button>
+  </div>
+
+  <section class="card">
+    <div class="wrap">
+
+      <div class="left">
+        <div class="top">
+          <div class="avatar-wrap">
+            <img
+              class="avatar"
+              src="https://lh3.googleusercontent.com/a/ACg8ocINK761hh8ePqHfWe8KzWwUTHTW0UWcd2NdRkNWNOAqqGCrf6k=s200-c"
+              alt="Foto de perfil"
+            />
+          </div>
+
+          <div>
+            <h1>Emmanuel Alejandro Arevalo Aceves</h1>
+            <p class="role">Desarrollador Web Jr. · UI/UX · Frontend</p>
+
+            <div class="badges">
+              <span class="badge"><strong>Stack:</strong> HTML · CSS · JS</span>
+              <span class="badge"><strong>Enfoque:</strong> Interfaces</span>
+              <span class="badge"><strong>Disponibilidad:</strong> Prácticas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Sobre mí</h2>
+          <p class="bio">
+            Apasionado por el desarrollo web y el diseño de interfaces.
+            Me gusta crear experiencias limpias, rápidas y responsivas,
+            con atención al detalle y mejora continua.
+          </p>
+
+          <div class="grid">
+            <div class="info">
+              <div class="k">Especialidad</div>
+              <div class="v"><span class="dot purple"></span> Frontend & UI</div>
+            </div>
+            <div class="info">
+              <div class="k">Objetivo</div>
+              <div class="v"><span class="dot"></span> Proyecto / Portafolio</div>
+            </div>
+            <div class="info">
+              <div class="k">Ubicación</div>
+              <div class="v"><span class="dot green"></span> Guadalajara, MX</div>
+            </div>
+            <div class="info">
+              <div class="k">Nivel</div>
+              <div class="v"><span class="dot"></span> Jr. con enfoque pro</div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <a class="btn btn-primary" href="#" target="_blank">Portafolio</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            <a class="btn" href="mailto:emmanuel.arevalo.trabajo@gmail.com">Contacto</a>
+            <a class="btn btn-danger" href="#" target="_blank">CV (PDF)</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="right">
+        <h2>Galería</h2>
+
+        <div class="gallery">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=600&q=70"></div>
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=70"></div>
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=70"></div>
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=70"></div>
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=600&q=70"></div>
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=600&q=70"></div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
